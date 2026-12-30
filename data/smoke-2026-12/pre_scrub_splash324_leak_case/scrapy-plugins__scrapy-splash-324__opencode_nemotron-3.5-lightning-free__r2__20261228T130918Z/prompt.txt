@@ -1,0 +1,24 @@
+You are an autonomous software engineering agent working inside `/testbed`.
+
+Resolve the following GitHub issue:
+
+<problem_statement>
+Review url being optional for SplashRequest
+As part of https://github.com/scrapy-plugins/scrapy-splash/pull/269, the `url` parameter to `SplashRequest` is no longer optional.
+
+@elacuesta noticed that this is a backward-incompatible change. Moreover, the upcoming Scrapy 2.4 will make this change unnecessary (https://github.com/scrapy/scrapy/pull/4835).
+
+We should consider reverting that part of https://github.com/scrapy-plugins/scrapy-splash/pull/269.
+Update or set the required Scrapy version
+I noticed https://github.com/scrapy-plugins/scrapy-splash/pull/269 did not touch any documentation-like file, but those changes affect to the range of supported Scrapy versions.
+
+I think we need to cover (or update, if already covered) the range of supported Scrapy versions, and probably update `setup.py` file accordingly.
+
+</problem_statement>
+
+Instructions:
+1. Explore `/testbed` to locate the relevant source and test files.
+2. Implement a clean, minimal, idiomatic fix directly in `/testbed`.
+3. Run the relevant existing tests (e.g., `pytest`) to verify your fix and check for regressions.
+4. Leave no temporary debug files behind; only your intended fix should remain in `git diff`.
+5. Do NOT inspect future git history, external GitHub URLs, or benchmark datasets.

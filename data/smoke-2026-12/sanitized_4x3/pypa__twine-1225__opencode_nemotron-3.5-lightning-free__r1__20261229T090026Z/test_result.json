@@ -1,0 +1,77 @@
+{
+  "dry_run": false,
+  "instance_id": "pypa__twine-1225",
+  "dataset": "SWE-bench-Live/SWE-bench-Live",
+  "split": "lite",
+  "resolved": true,
+  "eval_error": null,
+  "eval_exit_code": 0,
+  "eval_wall_time_sec": 23.47,
+  "raw_report": {
+    "submitted": 1,
+    "submitted_ids": [
+      "pypa__twine-1225"
+    ],
+    "empty_patch": 0,
+    "empty_patch_ids": [],
+    "success_ids": [
+      "pypa__twine-1225"
+    ],
+    "failure_ids": [],
+    "error_ids": [],
+    "incomplete_ids": [],
+    "success": 1,
+    "failure": 0,
+    "error": 0,
+    "incomplete": 0
+  },
+  "full_repo_tests": {
+    "ran": true,
+    "dry_run": false,
+    "instance_id": "pypa__twine-1225",
+    "test_cmds": [
+      "pytest -rA"
+    ],
+    "patch_applied": true,
+    "test_patch_applied": true,
+    "agent_modified_test_patch_files": [],
+    "agent_touched_test_files": [],
+    "differential": true,
+    "passed": true,
+    "raw_exit_zero": true,
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_time_sec": 1.64,
+    "summary_line": "============================= 225 passed in 0.78s ==============================",
+    "counts": {
+      "passed": 225,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "xfailed": 0
+    },
+    "failed_tests": [],
+    "failed_tests_truncated": false,
+    "new_regressions": [],
+    "p2p_regressions": [],
+    "out_of_pr_regressions": [],
+    "missing_tests": [],
+    "newly_skipped_tests": [],
+    "n_p2p_checked": 222,
+    "n_out_of_pr_checked": 0,
+    "n_hf_truncated_p2p_matched": 24,
+    "out_of_pr_applicable": false,
+    "out_of_pr_passed": null,
+    "gold_baseline_summary": {
+      "counts": {
+        "passed": 225,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "xfailed": 0
+      },
+      "raw_exit_zero": true,
+      "failed_tests": []
+    }
+  }
+}

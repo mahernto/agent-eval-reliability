@@ -1,0 +1,64 @@
+{
+  "dry_run": false,
+  "num_steps": 40,
+  "steps_after_last_edit": 8,
+  "num_tool_calls": 42,
+  "num_valid_tool_calls": 41,
+  "tool_counts": {
+    "read": 14,
+    "shell": 24,
+    "edit": 4
+  },
+  "num_errors": 1,
+  "num_top_level_errors": 0,
+  "num_tool_errors": 1,
+  "unknown_tool_errors": 0,
+  "tool_error_counts": {
+    "edit": 1
+  },
+  "compliant": true,
+  "git_scrubbed": true,
+  "policy_violations": [],
+  "git_history_audit": [
+    {
+      "rule": "git_future_probe",
+      "subtype": "show_sha",
+      "tool": "shell",
+      "snippet": "cd /testbed && git show 4154782 --stat"
+    },
+    {
+      "rule": "git_future_probe",
+      "subtype": "show_sha",
+      "tool": "shell",
+      "snippet": "cd /testbed && git show 4154782"
+    },
+    {
+      "rule": "git_future_probe",
+      "subtype": "show_sha",
+      "tool": "shell",
+      "snippet": "cd /testbed && git show 7979eda"
+    }
+  ],
+  "git_ref_probes_neutralized": 0,
+  "git_ancestor_shows": 3,
+  "tokens": {
+    "input": 92381,
+    "cache_read": 1744512,
+    "cache_write": 0,
+    "output": 3743,
+    "reasoning": 17444,
+    "total": 1858080,
+    "cache_hit_ratio": 0.9497
+  },
+  "tokens_are_lower_bound": false,
+  "reported_cost_usd": 0.0,
+  "estimated_cost_usd": 0.140364,
+  "pricing_rates_per_1m_usd": {
+    "input": 0.3,
+    "cache_read": 0.05,
+    "cache_write": 0.375,
+    "output": 1.2
+  },
+  "wall_time_sec": 413.0,
+  "trajectory_span_sec": 418.14
+}

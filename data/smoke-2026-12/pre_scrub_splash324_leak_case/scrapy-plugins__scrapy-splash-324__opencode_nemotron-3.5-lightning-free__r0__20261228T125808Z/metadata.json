@@ -1,0 +1,37 @@
+{
+  "run_id": "scrapy-plugins__scrapy-splash-324__opencode_nemotron-3.5-lightning-free__r0__20261228T125808Z",
+  "timestamp_utc": "2026-12-28T13:03:12.696718+00:00",
+  "dry_run": false,
+  "dataset": "SWE-bench-Live/SWE-bench-Live",
+  "split": "lite",
+  "instance_id": "scrapy-plugins__scrapy-splash-324",
+  "repo": "scrapy-plugins/scrapy-splash",
+  "docker_image": "starryzhang/sweb.eval.x86_64.scrapy-plugins_1776_scrapy-splash-324",
+  "agent": "opencode",
+  "agent_version": "opencode v2.6.7",
+  "model": "opencode/nemotron-3.5-lightning-free",
+  "repeat_idx": 0,
+  "agent_exit_code": 124,
+  "timed_out": true,
+  "wall_time_sec": 300.0,
+  "patch_summary": {
+    "empty": false,
+    "chars": 446,
+    "files_modified": [
+      "scrapy_splash/request.py"
+    ],
+    "files_created": [],
+    "files_deleted": [],
+    "lines_added": 1,
+    "lines_removed": 1
+  },
+  "raw_patch_sha256": "30cc1e3a3439405892b26460f844ccabef4de82af6b9b5b54711ab1bd99f14dd",
+  "semantic_patch_sha256": "29a4d9de769794b4c78100d39ac0529b736e3b2dbf13b135bd09ad91278b5e66",
+  "git_scrub": {
+    "scrubbed": false,
+    "pre_scrub_future_commits": 12,
+    "post_scrub_future_commits": 12,
+    "note": "pre-scrub 300s run before git history scrubbing",
+    "count_method": "--all --not HEAD"
+  }
+}

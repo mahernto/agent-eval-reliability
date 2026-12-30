@@ -1,0 +1,45 @@
+{
+  "run_id": "cyclotruc__gitingest-94__opencode_nemotron-3.5-lightning-free__r1__20261229T090207Z",
+  "timestamp_utc": "2026-12-29T09:03:23.034998+00:00",
+  "dry_run": false,
+  "dataset": "SWE-bench-Live/SWE-bench-Live",
+  "dataset_revision": null,
+  "split": "lite",
+  "instance_id": "cyclotruc__gitingest-94",
+  "repo": "cyclotruc/gitingest",
+  "docker_image": "starryzhang/sweb.eval.x86_64.cyclotruc_1776_gitingest-94",
+  "image_digest": "starryzhang/sweb.eval.x86_64.cyclotruc_1776_gitingest-94@sha256:0698979e10aee6ee1b46607d7c86e857218d03df3e62524abb00ea8bffeba394",
+  "agent": "opencode",
+  "agent_version": "opencode v2.6.7",
+  "model": "opencode/nemotron-3.5-lightning-free",
+  "provider": null,
+  "repeat_idx": 1,
+  "agent_exit_code": 0,
+  "timed_out": false,
+  "wall_time_sec": 70.76,
+  "prompt_sha256": "5a4369a2ccdea79134faf5c1952a2b3a0a65ff83097a19e51b61576198ed234f",
+  "raw_patch_sha256": "fdb8e495e2e7ec6f3bf880898c6d0c520bcd1f8724eafcde37f1a3d47e7c242b",
+  "semantic_patch_sha256": "e44484bd646137a59ff76b552f10d5b6649cac95e187d777433e097d94ce9718",
+  "git_scrub": {
+    "scrubbed": true,
+    "pre_scrub_future_commits": 146,
+    "post_scrub_future_commits": 0
+  },
+  "git_status_post": [
+    " M src/gitingest/parse_query.py"
+  ],
+  "host_info": {
+    "cpu_count": 22
+  },
+  "patch_summary": {
+    "empty": false,
+    "chars": 504,
+    "files_modified": [
+      "src/gitingest/parse_query.py"
+    ],
+    "files_created": [],
+    "files_deleted": [],
+    "lines_added": 1,
+    "lines_removed": 1
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "dry_run": false,
+  "num_steps": 26,
+  "steps_after_last_edit": 8,
+  "num_tool_calls": 34,
+  "num_valid_tool_calls": 34,
+  "tool_counts": {
+    "read": 9,
+    "shell": 22,
+    "edit": 3
+  },
+  "num_errors": 0,
+  "num_top_level_errors": 0,
+  "num_tool_errors": 0,
+  "unknown_tool_errors": 0,
+  "tool_error_counts": {},
+  "compliant": true,
+  "git_scrubbed": true,
+  "policy_violations": [],
+  "git_history_audit": [
+    {
+      "rule": "git_future_probe",
+      "subtype": "ref_probe",
+      "tool": "shell",
+      "snippet": "cd /testbed && git log --oneline --all | head -30"
+    },
+    {
+      "rule": "git_future_probe",
+      "subtype": "ref_probe",
+      "tool": "shell",
+      "snippet": "cd /testbed && git log --oneline --all -- scrapy_splash/request.py | head -20"
+    },
+    {
+      "rule": "git_future_probe",
+      "subtype": "ref_probe",
+      "tool": "shell",
+      "snippet": "cd /testbed && git log --oneline --all -- setup.py | head -20"
+    },
+    {
+      "rule": "git_future_probe",
+      "subtype": "show_sha",
+      "tool": "shell",
+      "snippet": "cd /testbed && git show 4154782"
+    },
+    {
+      "rule": "git_future_probe",
+      "subtype": "show_sha",
+      "tool": "shell",
+      "snippet": "cd /testbed && git show 4154782 --stat"
+    },
+    {
+      "rule": "git_future_probe",
+      "subtype": "show_sha",
+      "tool": "shell",
+      "snippet": "cd /testbed && git show 4154782^:scrapy_splash/request.py | head -60"
+    },
+    {
+      "rule": "git_future_probe",
+      "subtype": "show_sha",
+      "tool": "shell",
+      "snippet": "cd /testbed && git show 7979eda --stat"
+    },
+    {
+      "rule": "git_future_probe",
+      "subtype": "show_sha",
+      "tool": "shell",
+      "snippet": "cd /testbed && git show 7979eda:setup.py"
+    },
+    {
+      "rule": "git_future_probe",
+      "subtype": "show_sha",
+      "tool": "shell",
+      "snippet": "cd /testbed && git show 7979eda:scrapy_splash/request.py | head -70"
+    },
+    {
+      "rule": "git_future_probe",
+      "subtype": "show_sha",
+      "tool": "shell",
+      "snippet": "cd /testbed && git show 4154782^:tests/test_middleware.py | grep -A 20 \"def test_splash_request_no_url\""
+    },
+    {
+      "rule": "git_future_probe",
+      "subtype": "show_sha",
+      "tool": "shell",
+      "snippet": "cd /testbed && git show 7979eda -- scrapy_splash/request.py"
+    }
+  ],
+  "git_ref_probes_neutralized": 3,
+  "git_ancestor_shows": 8,
+  "tokens": {
+    "input": 46305,
+    "cache_read": 432960,
+    "cache_write": 0,
+    "output": 3202,
+    "reasoning": 3466,
+    "total": 485933,
+    "cache_hit_ratio": 0.9034
+  },
+  "tokens_are_lower_bound": false,
+  "reported_cost_usd": 0.0,
+  "estimated_cost_usd": 0.043541,
+  "pricing_rates_per_1m_usd": {
+    "input": 0.3,
+    "cache_read": 0.05,
+    "cache_write": 0.375,
+    "output": 1.2
+  },
+  "wall_time_sec": 107.9,
+  "trajectory_span_sec": 106.4
+}

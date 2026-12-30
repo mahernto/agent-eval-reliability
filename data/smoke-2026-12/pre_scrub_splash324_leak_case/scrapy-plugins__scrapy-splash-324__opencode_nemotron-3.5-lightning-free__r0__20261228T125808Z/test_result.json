@@ -1,0 +1,31 @@
+{
+  "dry_run": false,
+  "instance_id": "scrapy-plugins__scrapy-splash-324",
+  "dataset": "SWE-bench-Live/SWE-bench-Live",
+  "split": "lite",
+  "resolved": false,
+  "eval_exit_code": 0,
+  "eval_wall_time_sec": 26.71,
+  "raw_report": {
+    "submitted": 1,
+    "submitted_ids": [
+      "scrapy-plugins__scrapy-splash-324"
+    ],
+    "empty_patch": 0,
+    "empty_patch_ids": [],
+    "success_ids": [],
+    "failure_ids": [
+      "scrapy-plugins__scrapy-splash-324"
+    ],
+    "error_ids": [],
+    "incomplete_ids": [],
+    "success": 0,
+    "failure": 1,
+    "error": 0,
+    "incomplete": 0
+  },
+  "full_repo_tests": {
+    "ran": false,
+    "status": "skipped_not_resolved"
+  }
+}

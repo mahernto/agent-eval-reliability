@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Secrets & local overrides
+.env
+.env.*
+*.key
+
+# Temporary & local dry-run artifacts
+tmp/
+.pytest_cache/
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,353 @@
+[
+  {
+    "instance_id": "cyclotruc__gitingest-94",
+    "repo": "cyclotruc/gitingest",
+    "created_at": "2025-01-01",
+    "gold_files": 1,
+    "gold_lines": 2,
+    "n_f2p": 1,
+    "n_p2p": 30,
+    "test_cmds": [
+      "pytest -rA"
+    ],
+    "docker_image": "starryzhang/sweb.eval.x86_64.cyclotruc_1776_gitingest-94",
+    "leak_flags": [],
+    "docker_pull_ok": true,
+    "pull_sec": 1.36,
+    "gold_full_tests_ok": true,
+    "gold_exit_code": 0,
+    "gold_timed_out": false,
+    "gold_test_sec": 1.31,
+    "tail": [
+      "",
+      "/usr/local/lib/python3.10/site-packages/pytest_asyncio/plugin.py:207: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.",
+      "The event loop scope for asynchronous fixtures will default to the fixture caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to function scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\"",
+      "",
+      "  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))"
+    ]
+  },
+  {
+    "instance_id": "cyclotruc__gitingest-115",
+    "repo": "cyclotruc/gitingest",
+    "created_at": "2025-01-08",
+    "gold_files": 1,
+    "gold_lines": 3,
+    "n_f2p": 1,
+    "n_p2p": 32,
+    "test_cmds": [
+      "pytest -rA"
+    ],
+    "docker_image": "starryzhang/sweb.eval.x86_64.cyclotruc_1776_gitingest-115",
+    "leak_flags": [],
+    "docker_pull_ok": true,
+    "pull_sec": 1.11,
+    "gold_full_tests_ok": true,
+    "gold_exit_code": 0,
+    "gold_timed_out": false,
+    "gold_test_sec": 1.16,
+    "tail": [
+      "",
+      "/usr/local/lib/python3.10/site-packages/pytest_asyncio/plugin.py:207: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.",
+      "The event loop scope for asynchronous fixtures will default to the fixture caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to function scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\"",
+      "",
+      "  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))"
+    ]
+  },
+  {
+    "instance_id": "dynaconf__dynaconf-1241",
+    "repo": "dynaconf/dynaconf",
+    "created_at": "2025-02-10",
+    "gold_files": 1,
+    "gold_lines": 7,
+    "n_f2p": 1,
+    "n_p2p": 27,
+    "test_cmds": [
+      "pytest -m \"not integration\" -v -l --tb=short --maxfail=1 -rA tests/"
+    ],
+    "docker_image": "starryzhang/sweb.eval.x86_64.dynaconf_1776_dynaconf-1241",
+    "leak_flags": [],
+    "docker_pull_ok": true,
+    "pull_sec": 1.15,
+    "gold_full_tests_ok": true,
+    "gold_exit_code": 0,
+    "gold_timed_out": false,
+    "gold_test_sec": 17.21,
+    "tail": [
+      "SKIPPED [1] tests/test_typed.py:146: not supported on 3.9",
+      "SKIPPED [1] tests/test_typed.py:979: not supported on 3.9",
+      "XFAIL tests/test_typed.py::test_list_enclosed_type_with_multi_args",
+      "=== 537 passed, 2 skipped, 17 deselected, 1 xfailed, 204 warnings in 15.22s ====",
+      ""
+    ]
+  },
+  {
+    "instance_id": "jazzband__tablib-613",
+    "repo": "jazzband/tablib",
+    "created_at": "2025-02-19",
+    "gold_files": 1,
+    "gold_lines": 9,
+    "n_f2p": 1,
+    "n_p2p": 163,
+    "test_cmds": [
+      "pytest -rA"
+    ],
+    "docker_image": "starryzhang/sweb.eval.x86_64.jazzband_1776_tablib-613",
+    "leak_flags": [],
+    "docker_pull_ok": true,
+    "pull_sec": 1.1,
+    "gold_full_tests_ok": true,
+    "gold_exit_code": 0,
+    "gold_timed_out": false,
+    "gold_test_sec": 3.58,
+    "tail": [
+      "PASSED tests/test_tablib_dbfpy_packages_utils.py::UtilsGetDateTimeTestCase::test_getDateTime_datetime_timestamp",
+      "PASSED tests/test_tablib_dbfpy_packages_utils.py::UtilsGetDateTimeTestCase::test_getDateTime_none",
+      "PASSED tests/test_tablib_dbfpy_packages_utils.py::InvalidValueTestCase::test_sanity",
+      "============================= 164 passed in 2.59s ==============================",
+      ""
+    ]
+  },
+  {
+    "instance_id": "amoffat__sh-744",
+    "repo": "amoffat/sh",
+    "created_at": "2025-01-08",
+    "gold_files": 1,
+    "gold_lines": 5,
+    "n_f2p": 1,
+    "n_p2p": 178,
+    "test_cmds": [
+      "pytest -rA"
+    ],
+    "docker_image": "starryzhang/sweb.eval.x86_64.amoffat_1776_sh-744",
+    "leak_flags": [],
+    "docker_pull_ok": true,
+    "pull_sec": 28.52,
+    "gold_full_tests_ok": true,
+    "gold_exit_code": 0,
+    "gold_timed_out": false,
+    "gold_test_sec": 56.84,
+    "tail": [
+      "PASSED tests/sh_test.py::ExecutionContextTests::test_command_with_baked_call_args",
+      "PASSED tests/sh_test.py::ExecutionContextTests::test_no_interfere2",
+      "SKIPPED [1] tests/sh_test.py:2337: what's the best way to test a different '_encoding' special keywordargument?",
+      "================= 179 passed, 1 skipped, 12 warnings in 54.50s =================",
+      ""
+    ]
+  },
+  {
+    "instance_id": "pypa__twine-1225",
+    "repo": "pypa/twine",
+    "created_at": "2025-01-28",
+    "gold_files": 2,
+    "gold_lines": 7,
+    "n_f2p": 3,
+    "n_p2p": 216,
+    "test_cmds": [
+      "pytest -rA"
+    ],
+    "docker_image": "starryzhang/sweb.eval.x86_64.pypa_1776_twine-1225",
+    "leak_flags": [],
+    "docker_pull_ok": true,
+    "pull_sec": 6.7,
+    "gold_full_tests_ok": true,
+    "gold_exit_code": 0,
+    "gold_timed_out": false,
+    "gold_test_sec": 1.94,
+    "tail": [
+      "PASSED tests/test_wheel.py::test_read_non_existent_wheel_file_name",
+      "PASSED tests/test_wheel.py::test_read_invalid_wheel_extension",
+      "PASSED tests/test_wheel.py::test_read_wheel_empty_metadata",
+      "============================= 225 passed in 0.76s ==============================",
+      ""
+    ]
+  },
+  {
+    "instance_id": "modelcontextprotocol__python-sdk-222",
+    "repo": "modelcontextprotocol/python-sdk",
+    "created_at": "2025-02-20",
+    "gold_files": 2,
+    "gold_lines": 33,
+    "n_f2p": 9,
+    "n_p2p": 156,
+    "test_cmds": [
+      "uv run pytest -rA"
+    ],
+    "docker_image": "starryzhang/sweb.eval.x86_64.modelcontextprotocol_1776_python-sdk-222",
+    "leak_flags": [],
+    "docker_pull_ok": true,
+    "pull_sec": 0.96,
+    "gold_full_tests_ok": false,
+    "gold_exit_code": 1,
+    "gold_timed_out": false,
+    "gold_test_sec": 7.46,
+    "tail": [
+      "",
+      "   Building mcp @ file:///testbed",
+      "      Built mcp @ file:///testbed",
+      "Uninstalled 1 package in 4ms",
+      "Installed 1 package in 2ms"
+    ]
+  },
+  {
+    "instance_id": "modelcontextprotocol__python-sdk-167",
+    "repo": "modelcontextprotocol/python-sdk",
+    "created_at": "2025-01-23",
+    "gold_files": 3,
+    "gold_lines": 155,
+    "n_f2p": 2,
+    "n_p2p": 156,
+    "test_cmds": [
+      "uv run pytest -rA"
+    ],
+    "docker_image": "starryzhang/sweb.eval.x86_64.modelcontextprotocol_1776_python-sdk-167",
+    "leak_flags": [],
+    "docker_pull_ok": true,
+    "pull_sec": 7.66,
+    "gold_full_tests_ok": false,
+    "gold_exit_code": 1,
+    "gold_timed_out": false,
+    "gold_test_sec": 5.84,
+    "tail": [
+      "FAILED tests/server/fastmcp/resources/test_file_resources.py::TestFileResource::test_permission_error",
+      "============= 1 failed, 158 passed, 2 skipped, 3 warnings in 2.91s =============",
+      "",
+      "Uninstalled 1 package in 2ms",
+      "Installed 1 package in 1ms"
+    ]
+  },
+  {
+    "instance_id": "projectmesa__mesa-2632",
+    "repo": "projectmesa/mesa",
+    "created_at": "2025-01-20",
+    "gold_files": 1,
+    "gold_lines": 16,
+    "n_f2p": 2,
+    "n_p2p": 250,
+    "test_cmds": [
+      "pytest -rA"
+    ],
+    "docker_image": "starryzhang/sweb.eval.x86_64.projectmesa_1776_mesa-2632",
+    "leak_flags": [],
+    "docker_pull_ok": true,
+    "pull_sec": 31.06,
+    "gold_full_tests_ok": true,
+    "gold_exit_code": 0,
+    "gold_timed_out": false,
+    "gold_test_sec": 11.76,
+    "tail": [
+      "PASSED tests/test_space.py::TestMultipleNetworkGrid::test_is_cell_empty",
+      "PASSED tests/test_space.py::TestMultipleNetworkGrid::test_move_agent",
+      "SKIPPED [1] tests/test_space.py: a perf test will slow down the CI",
+      "================ 252 passed, 1 skipped, 1201 warnings in 9.22s =================",
+      ""
+    ]
+  },
+  {
+    "instance_id": "reata__sqllineage-694",
+    "repo": "reata/sqllineage",
+    "created_at": "2025-03-09",
+    "gold_files": 2,
+    "gold_lines": 4,
+    "n_f2p": 4,
+    "n_p2p": 423,
+    "test_cmds": [
+      "pytest -rA"
+    ],
+    "docker_image": "starryzhang/sweb.eval.x86_64.reata_1776_sqllineage-694",
+    "leak_flags": [],
+    "docker_pull_ok": true,
+    "pull_sec": 31.89,
+    "gold_full_tests_ok": true,
+    "gold_exit_code": 0,
+    "gold_timed_out": false,
+    "gold_test_sec": 45.51,
+    "tail": [
+      "PASSED tests/sql/table/test_update.py::test_update",
+      "PASSED tests/sql/table/test_update.py::test_update_from",
+      "PASSED tests/sql/table/test_update_dialect_specific.py::test_update_with_join[mysql]",
+      "====================== 428 passed, 502 warnings in 42.69s ======================",
+      ""
+    ]
+  },
+  {
+    "instance_id": "wireservice__csvkit-1281",
+    "repo": "wireservice/csvkit",
+    "created_at": "2025-02-24",
+    "gold_files": 4,
+    "gold_lines": 8,
+    "n_f2p": 2,
+    "n_p2p": 339,
+    "test_cmds": [
+      "pytest -rA"
+    ],
+    "docker_image": "starryzhang/sweb.eval.x86_64.wireservice_1776_csvkit-1281",
+    "leak_flags": [],
+    "docker_pull_ok": true,
+    "pull_sec": 7.7,
+    "gold_full_tests_ok": false,
+    "gold_exit_code": 1,
+    "gold_timed_out": false,
+    "gold_test_sec": 10.62,
+    "tail": [
+      "SKIPPED [1] tests/test_utilities/test_csvsql.py:67: Windows only",
+      "SKIPPED [2] tests/test_utilities/test_csvstack.py:25: Windows only",
+      "FAILED tests/test_utilities/test_csvstat.py::TestCSVStat::test_decimal_format",
+      "============ 1 failed, 341 passed, 4 skipped, 32 warnings in 9.46s =============",
+      ""
+    ]
+  },
+  {
+    "instance_id": "wireservice__csvkit-1274",
+    "repo": "wireservice/csvkit",
+    "created_at": "2025-02-09",
+    "gold_files": 3,
+    "gold_lines": 12,
+    "n_f2p": 1,
+    "n_p2p": 339,
+    "test_cmds": [
+      "pytest -rA"
+    ],
+    "docker_image": "starryzhang/sweb.eval.x86_64.wireservice_1776_csvkit-1274",
+    "leak_flags": [],
+    "docker_pull_ok": true,
+    "pull_sec": 7.63,
+    "gold_full_tests_ok": false,
+    "gold_exit_code": 1,
+    "gold_timed_out": false,
+    "gold_test_sec": 11.08,
+    "tail": [
+      "SKIPPED [1] tests/test_utilities/test_csvsql.py:67: Windows only",
+      "SKIPPED [2] tests/test_utilities/test_csvstack.py:25: Windows only",
+      "FAILED tests/test_utilities/test_csvstat.py::TestCSVStat::test_decimal_format",
+      "============ 1 failed, 340 passed, 4 skipped, 32 warnings in 9.94s =============",
+      ""
+    ]
+  },
+  {
+    "instance_id": "scrapy-plugins__scrapy-splash-324",
+    "repo": "scrapy-plugins/scrapy-splash",
+    "created_at": "2025-01-29",
+    "gold_files": 3,
+    "gold_lines": 13,
+    "n_f2p": 17,
+    "n_p2p": 43,
+    "test_cmds": [
+      "pytest -rA --doctest-modules --doctest-glob '*.py,*.rst' --cov=scrapy_splash README.rst scrapy_splash tests"
+    ],
+    "docker_image": "starryzhang/sweb.eval.x86_64.scrapy-plugins_1776_scrapy-splash-324",
+    "leak_flags": [],
+    "docker_pull_ok": true,
+    "pull_sec": 7.01,
+    "gold_full_tests_ok": true,
+    "gold_exit_code": 0,
+    "gold_timed_out": false,
+    "gold_test_sec": 5.82,
+    "tail": [
+      "SKIPPED [1] tests/test_integration.py:383: set SPLASH_URL environment variable to run integrational tests",
+      "SKIPPED [1] tests/test_integration.py:434: set SPLASH_URL environment variable to run integrational tests",
+      "SKIPPED [1] tests/test_integration.py:475: set SPLASH_URL environment variable to run integrational tests",
+      "================ 60 passed, 12 skipped, 1025 warnings in 3.80s =================",
+      ""
+    ]
+  }
+]

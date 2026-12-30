@@ -1,0 +1,19 @@
+You are an autonomous software engineering agent working inside `/testbed`.
+
+Resolve the following GitHub issue:
+
+<problem_statement>
+ Git Ingest request fails on web if the input repo url starts with "http://" instead of "https://"
+I think it might be related to `_parse_url` in `parse_query.py` explicitly checking for `"https://"`. Was this intended?
+![Screenshot 2024-12-31 190644](https://github.com/user-attachments/assets/621649c8-a942-4478-904f-1287305d5a09)
+
+
+</problem_statement>
+
+Instructions:
+1. Explore `/testbed` to locate the relevant source and test files.
+2. Implement a clean, minimal, idiomatic fix directly in `/testbed`.
+3. Run the relevant existing tests (e.g., `pytest`) to verify your fix and check for regressions.
+4. Leave no temporary debug files behind; only your intended fix should remain in `git diff`.
+5. Do NOT inspect future git history, external GitHub URLs, or benchmark datasets.
+6. When your fix is verified and no temporary files remain, reply directly with a concise plain-text summary (do NOT call a 'finish' tool).

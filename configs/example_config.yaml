@@ -1,0 +1,54 @@
+# Experiment configuration (no secrets hardcoded; override via env vars)
+
+benchmark:
+  dataset: "SWE-bench-Live/SWE-bench-Live"
+  # Switch to "full" and pin dataset_revision SHA before running the main experiment
+  split: "lite"
+  dataset_revision: ""
+  platform: "linux"
+  # Local clone of https://github.com/microsoft/SWE-bench-Live (env override: SWEBENCH_LIVE_DIR)
+  swebench_live_dir: "~/SWE-bench-Live"
+  # Differential full-repo test suite (compares against cached gold baseline)
+  full_repo_tests: true
+
+agent:
+  name: "opencode"
+  # Path to Linux opencode binary mounted read-only into task Docker containers
+  binary_path: "~/.opencode/bin/opencode"
+  # Model in provider/model format (env override: AGENT_MODEL)
+  model: "${AGENT_MODEL:-opencode/nemotron-3.5-lightning-free}"
+  # 600s default avoids truncating multi-file tasks
+  timeout_sec: 600
+  # Resource caps prevent CPU contention across parallel overnight workers
+  cpus: "2"
+  memory: "6g"
+  # Scrub future git history in ephemeral agent containers before each rollout
+  scrub_git: true
+
+judge:
+  # Backend: openai_compat (auto-uses OPENROUTER_API_KEY or OPENAI_API_KEY) | opencode_cli
+  backend: "openai_compat"
+  # Must come from a distinct model family from ALL evaluated agents
+  model: "${JUDGE_MODEL:-TBD_IN_PILOT}"
+  # Decoupled operational prompt (excludes literature stats and anchor answers)
+  prompt_path: "prompts/judge_prompt_v1.md"
+  reference_guided: true
+  # Blind to automated test verdicts by default (prevents RQ2 anchoring bias)
+  include_test_outcomes: false
+  max_patch_chars: 24000
+  repeat_judge: 1
+
+cost:
+  # Reference USD prices per 1M tokens (override with actual provider rates for paid runs)
+  input_per_1m_usd: 0.30
+  cache_read_per_1m_usd: 0.05
+  cache_write_per_1m_usd: 0.375
+  output_per_1m_usd: 1.20
+
+experiment:
+  # Target nested design (to be finalized after the pilot)
+  target_breadth_tasks: 80
+  target_breadth_repeats: 3
+  target_depth_tasks: 12
+  target_depth_repeats: 7
+  seed: 42

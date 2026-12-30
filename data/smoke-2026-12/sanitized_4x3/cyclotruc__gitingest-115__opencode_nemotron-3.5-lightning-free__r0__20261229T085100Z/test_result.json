@@ -1,0 +1,79 @@
+{
+  "dry_run": false,
+  "instance_id": "cyclotruc__gitingest-115",
+  "dataset": "SWE-bench-Live/SWE-bench-Live",
+  "split": "lite",
+  "resolved": false,
+  "eval_error": null,
+  "eval_exit_code": 0,
+  "eval_wall_time_sec": 22.92,
+  "raw_report": {
+    "submitted": 1,
+    "submitted_ids": [
+      "cyclotruc__gitingest-115"
+    ],
+    "empty_patch": 0,
+    "empty_patch_ids": [],
+    "success_ids": [],
+    "failure_ids": [
+      "cyclotruc__gitingest-115"
+    ],
+    "error_ids": [],
+    "incomplete_ids": [],
+    "success": 0,
+    "failure": 1,
+    "error": 0,
+    "incomplete": 0
+  },
+  "full_repo_tests": {
+    "ran": true,
+    "dry_run": false,
+    "instance_id": "cyclotruc__gitingest-115",
+    "test_cmds": [
+      "pytest -rA"
+    ],
+    "patch_applied": true,
+    "test_patch_applied": true,
+    "agent_modified_test_patch_files": [],
+    "agent_touched_test_files": [],
+    "differential": true,
+    "passed": true,
+    "raw_exit_zero": false,
+    "timed_out": false,
+    "exit_code": 1,
+    "wall_time_sec": 1.14,
+    "summary_line": "========================= 1 failed, 32 passed in 0.14s =========================",
+    "counts": {
+      "passed": 32,
+      "failed": 1,
+      "errors": 0,
+      "skipped": 0,
+      "xfailed": 0
+    },
+    "failed_tests": [
+      "tests/test_parse_query.py::test_parse_query_mixed_case"
+    ],
+    "failed_tests_truncated": false,
+    "new_regressions": [],
+    "p2p_regressions": [],
+    "out_of_pr_regressions": [],
+    "missing_tests": [],
+    "newly_skipped_tests": [],
+    "n_p2p_checked": 32,
+    "n_out_of_pr_checked": 0,
+    "n_hf_truncated_p2p_matched": 0,
+    "out_of_pr_applicable": false,
+    "out_of_pr_passed": null,
+    "gold_baseline_summary": {
+      "counts": {
+        "passed": 33,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0,
+        "xfailed": 0
+      },
+      "raw_exit_zero": true,
+      "failed_tests": []
+    }
+  }
+}

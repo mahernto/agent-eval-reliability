@@ -1,0 +1,26 @@
+diff --git a/scrapy_splash/request.py b/scrapy_splash/request.py
+index 4471054..b687f2e 100644
+--- a/scrapy_splash/request.py
++++ b/scrapy_splash/request.py
+@@ -31,7 +31,7 @@ class SplashRequest(scrapy.Request):
+     It requires SplashMiddleware to work.
+     """
+     def __init__(self,
+-                 url,
++                 url=None,
+                  callback=None,
+                  method='GET',
+                  endpoint='render.html',
+@@ -48,7 +48,11 @@ class SplashRequest(scrapy.Request):
+                  meta=None,
+                  **kwargs):
+ 
+-        url = to_unicode(url)
++        if url is not None:
++            url = to_unicode(url)
++        else:
++            # url is optional; middleware will set it from request.url
++            url = ''
+ 
+         meta = copy.deepcopy(meta) or {}
+         splash_meta = meta.setdefault('splash', {})

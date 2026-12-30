@@ -1,0 +1,53 @@
+{
+  "dry_run": false,
+  "instance_id": "scrapy-plugins__scrapy-splash-324",
+  "dataset": "SWE-bench-Live/SWE-bench-Live",
+  "split": "lite",
+  "resolved": true,
+  "eval_exit_code": 0,
+  "eval_wall_time_sec": 28.0,
+  "raw_report": {
+    "submitted": 1,
+    "submitted_ids": [
+      "scrapy-plugins__scrapy-splash-324"
+    ],
+    "empty_patch": 0,
+    "empty_patch_ids": [],
+    "success_ids": [
+      "scrapy-plugins__scrapy-splash-324"
+    ],
+    "failure_ids": [],
+    "error_ids": [],
+    "incomplete_ids": [],
+    "success": 1,
+    "failure": 0,
+    "error": 0,
+    "incomplete": 0
+  },
+  "full_repo_tests": {
+    "ran": true,
+    "dry_run": false,
+    "instance_id": "scrapy-plugins__scrapy-splash-324",
+    "test_cmds": [
+      "pytest -rA --doctest-modules --doctest-glob '*.py,*.rst' --cov=scrapy_splash README.rst scrapy_splash tests"
+    ],
+    "passed": true,
+    "timed_out": false,
+    "exit_code": 0,
+    "wall_time_sec": 5.5,
+    "counts": {
+      "passed": 60,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 12,
+      "xfailed": 0
+    },
+    "failed_tests": [],
+    "failed_tests_truncated": false,
+    "n_out_of_pr_checked": 0,
+    "out_of_pr_applicable": false,
+    "out_of_pr_passed": null,
+    "p2p_regressions": [],
+    "out_of_pr_regressions": []
+  }
+}

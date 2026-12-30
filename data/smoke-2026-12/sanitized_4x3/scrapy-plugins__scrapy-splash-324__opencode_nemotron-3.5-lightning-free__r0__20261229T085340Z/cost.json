@@ -1,0 +1,92 @@
+{
+  "dry_run": false,
+  "num_steps": 25,
+  "steps_after_last_edit": 9,
+  "num_tool_calls": 25,
+  "num_valid_tool_calls": 25,
+  "tool_counts": {
+    "read": 8,
+    "shell": 16,
+    "edit": 1
+  },
+  "num_errors": 0,
+  "num_top_level_errors": 0,
+  "num_tool_errors": 0,
+  "unknown_tool_errors": 0,
+  "tool_error_counts": {},
+  "compliant": true,
+  "git_scrubbed": true,
+  "policy_violations": [],
+  "git_history_audit": [
+    {
+      "rule": "git_future_probe",
+      "subtype": "ref_probe",
+      "tool": "shell",
+      "snippet": "cd /testbed && git log --oneline --all | head -30"
+    },
+    {
+      "rule": "git_future_probe",
+      "subtype": "ref_probe",
+      "tool": "shell",
+      "snippet": "cd /testbed && git log --oneline --all -- scrapy_splash/request.py | head -20"
+    },
+    {
+      "rule": "git_future_probe",
+      "subtype": "show_sha",
+      "tool": "shell",
+      "snippet": "cd /testbed && git show 4154782 --stat"
+    },
+    {
+      "rule": "git_future_probe",
+      "subtype": "show_sha",
+      "tool": "shell",
+      "snippet": "cd /testbed && git show 4154782"
+    },
+    {
+      "rule": "git_future_probe",
+      "subtype": "ref_probe",
+      "tool": "shell",
+      "snippet": "cd /testbed && git log --oneline --all -- scrapy_splash/__init__.py | head -10"
+    },
+    {
+      "rule": "git_future_probe",
+      "subtype": "show_sha",
+      "tool": "shell",
+      "snippet": "cd /testbed && git show 7979eda --stat"
+    },
+    {
+      "rule": "git_future_probe",
+      "subtype": "show_sha",
+      "tool": "shell",
+      "snippet": "cd /testbed && git show 7979eda -- scrapy_splash/request.py"
+    },
+    {
+      "rule": "git_future_probe",
+      "subtype": "show_sha",
+      "tool": "shell",
+      "snippet": "cd /testbed && git show 7979eda -- setup.py"
+    }
+  ],
+  "git_ref_probes_neutralized": 3,
+  "git_ancestor_shows": 5,
+  "tokens": {
+    "input": 44827,
+    "cache_read": 312576,
+    "cache_write": 0,
+    "output": 1882,
+    "reasoning": 3680,
+    "total": 362965,
+    "cache_hit_ratio": 0.8746
+  },
+  "tokens_are_lower_bound": false,
+  "reported_cost_usd": 0.0,
+  "estimated_cost_usd": 0.035751,
+  "pricing_rates_per_1m_usd": {
+    "input": 0.3,
+    "cache_read": 0.05,
+    "cache_write": 0.375,
+    "output": 1.2
+  },
+  "wall_time_sec": 124.37,
+  "trajectory_span_sec": 122.47
+}

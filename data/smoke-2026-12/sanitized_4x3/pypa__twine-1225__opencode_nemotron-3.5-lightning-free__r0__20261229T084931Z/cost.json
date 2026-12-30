@@ -1,0 +1,47 @@
+{
+  "dry_run": false,
+  "num_steps": 15,
+  "steps_after_last_edit": 7,
+  "num_tool_calls": 14,
+  "num_valid_tool_calls": 13,
+  "tool_counts": {
+    "read": 4,
+    "grep": 1,
+    "glob": 1,
+    "edit": 3,
+    "shell": 5
+  },
+  "num_errors": 1,
+  "num_top_level_errors": 0,
+  "num_tool_errors": 1,
+  "unknown_tool_errors": 0,
+  "tool_error_counts": {
+    "edit": 1
+  },
+  "compliant": true,
+  "git_scrubbed": true,
+  "policy_violations": [],
+  "git_history_audit": [],
+  "git_ref_probes_neutralized": 0,
+  "git_ancestor_shows": 0,
+  "tokens": {
+    "input": 25371,
+    "cache_read": 133056,
+    "cache_write": 0,
+    "output": 1767,
+    "reasoning": 958,
+    "total": 161152,
+    "cache_hit_ratio": 0.8399
+  },
+  "tokens_are_lower_bound": false,
+  "reported_cost_usd": 0.0,
+  "estimated_cost_usd": 0.017534,
+  "pricing_rates_per_1m_usd": {
+    "input": 0.3,
+    "cache_read": 0.05,
+    "cache_write": 0.375,
+    "output": 1.2
+  },
+  "wall_time_sec": 54.18,
+  "trajectory_span_sec": 52.1
+}

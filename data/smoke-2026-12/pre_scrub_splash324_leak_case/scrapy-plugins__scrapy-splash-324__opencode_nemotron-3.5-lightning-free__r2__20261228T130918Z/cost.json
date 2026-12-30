@@ -1,0 +1,40 @@
+{
+  "dry_run": false,
+  "num_steps": 18,
+  "steps_after_last_edit": 1,
+  "num_tool_calls": 20,
+  "num_valid_tool_calls": 20,
+  "tool_counts": {
+    "read": 11,
+    "shell": 5,
+    "grep": 1,
+    "edit": 3
+  },
+  "num_errors": 0,
+  "num_top_level_errors": 0,
+  "num_tool_errors": 0,
+  "unknown_tool_errors": 0,
+  "tool_error_counts": {},
+  "compliant": true,
+  "policy_violations": [],
+  "tokens": {
+    "input": 109459,
+    "cache_read": 456192,
+    "cache_write": 0,
+    "output": 1838,
+    "reasoning": 9006,
+    "total": 576495,
+    "cache_hit_ratio": 0.8065
+  },
+  "tokens_are_lower_bound": true,
+  "reported_cost_usd": 0.0,
+  "estimated_cost_usd": 0.06866,
+  "pricing_rates_per_1m_usd": {
+    "input": 0.3,
+    "cache_read": 0.05,
+    "cache_write": 0.375,
+    "output": 1.2
+  },
+  "wall_time_sec": 300.09,
+  "trajectory_span_sec": 286.83
+}

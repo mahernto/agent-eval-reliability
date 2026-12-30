@@ -1,0 +1,45 @@
+{
+  "run_id": "pypa__twine-1225__opencode_nemotron-3.5-lightning-free__r2__20261229T091651Z",
+  "timestamp_utc": "2026-12-29T09:17:33.877525+00:00",
+  "dry_run": false,
+  "dataset": "SWE-bench-Live/SWE-bench-Live",
+  "dataset_revision": null,
+  "split": "lite",
+  "instance_id": "pypa__twine-1225",
+  "repo": "pypa/twine",
+  "docker_image": "starryzhang/sweb.eval.x86_64.pypa_1776_twine-1225",
+  "image_digest": "starryzhang/sweb.eval.x86_64.pypa_1776_twine-1225@sha256:15d5f3cfe009e66f07b67944fe639f479ddd75d7f4d2d937480a25179683f01e",
+  "agent": "opencode",
+  "agent_version": "opencode v2.6.7",
+  "model": "opencode/nemotron-3.5-lightning-free",
+  "provider": null,
+  "repeat_idx": 2,
+  "agent_exit_code": 0,
+  "timed_out": false,
+  "wall_time_sec": 36.97,
+  "prompt_sha256": "024a87ea733eaf444013c1daef2f9e2223f8bb7e2f2695349795998906e20985",
+  "raw_patch_sha256": "4ac92958ed0abb4b5ac6be727222210c52c1731f54b587390d779d6dd89cd8e3",
+  "semantic_patch_sha256": "d2be2dd8614314e38d696e3e0eb9853c8e9a46969c13e59f49dc04fe6ff3e372",
+  "git_scrub": {
+    "scrubbed": true,
+    "pre_scrub_future_commits": 31,
+    "post_scrub_future_commits": 0
+  },
+  "git_status_post": [
+    " M twine/sdist.py"
+  ],
+  "host_info": {
+    "cpu_count": 22
+  },
+  "patch_summary": {
+    "empty": false,
+    "chars": 1554,
+    "files_modified": [
+      "twine/sdist.py"
+    ],
+    "files_created": [],
+    "files_deleted": [],
+    "lines_added": 3,
+    "lines_removed": 3
+  }
+}
